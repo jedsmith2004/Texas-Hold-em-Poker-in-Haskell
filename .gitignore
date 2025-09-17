@@ -1,0 +1,25 @@
+# Texas Hold'em Poker
+
+dist/
+*.hi
+*.o
+*.exe
+assignment.exe
+assignment
+.stack-work/
+*.prof
+*.hp
+*.eventlog
+.HTF/
+.cabal-sandbox/
+cabal.sandbox.config
+*.tix
+.hpc/
+cabal.project.local
+cabal.project.local~
+.ghc.environment.*
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
